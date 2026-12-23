@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" width="460" height="280" role="img" aria-label="Book Cover: Foundations of Intelligent Systems">
+  <defs>
+    <filter id="shadow" x="-15%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="4" dy="8" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="coverGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0f2340"/>
+    </linearGradient>
+    <linearGradient id="spineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b172a"/>
+      <stop offset="70%" stop-color="#163052"/>
+      <stop offset="100%" stop-color="#0e2038"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="460" height="280" rx="6" fill="#f8fafc"/>
+
+  <g filter="url(#shadow)">
+    <!-- Cover body -->
+    <rect x="140" y="22" width="180" height="234" rx="3" fill="url(#coverGrad)"/>
+    <!-- Spine -->
+    <rect x="140" y="22" width="16" height="234" rx="2" fill="url(#spineGrad)"/>
+    <!-- Top accent stripe -->
+    <rect x="156" y="42" width="164" height="5" fill="#60a5fa"/>
+
+    <!-- Geometric motif -->
+    <g opacity="0.22" stroke="#93c5fd" stroke-width="1.2" fill="none">
+      <circle cx="238" cy="164" r="34"/>
+      <circle cx="218" cy="176" r="24"/>
+      <circle cx="258" cy="176" r="24"/>
+      <line x1="194" y1="164" x2="282" y2="164"/>
+    </g>
+
+    <!-- Title -->
+    <text x="238" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#f8fafc">Foundations of</text>
+    <text x="238" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#f8fafc">Intelligent Systems</text>
+    <line x1="188" y1="114" x2="288" y2="114" stroke="#60a5fa" stroke-width="1.4"/>
+    <text x="238" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.2" fill="#cbd5e1">A Statistical &amp; Causal Perspective</text>
+
+    <!-- Author & Publisher -->
+    <text x="238" y="216" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#e2e8f0">Mingyu Jin</text>
+    <text x="238" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" letter-spacing="1" fill="#94a3b8">EXAMPLE ACADEMIC PRESS</text>
+  </g>
+</svg>

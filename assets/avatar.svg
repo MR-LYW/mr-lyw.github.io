@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360" width="300" height="360" role="img" aria-label="Portrait placeholder">
+  <rect width="300" height="360" fill="#eef2f6"/>
+  <circle cx="150" cy="132" r="56" fill="#cbd5e1"/>
+  <path d="M58 316 C58 248, 242 248, 242 316 L242 360 L58 360 Z" fill="#cbd5e1"/>
+  <text x="150" y="334" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">Replace with Photo</text>
+  <text x="150" y="352" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#64748b">assets/avatar.jpg</text>
+</svg>

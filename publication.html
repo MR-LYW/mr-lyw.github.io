@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications | Mingyu Jin</title>
+  <meta name="description" content="Sample publications list for preview of Mingyu Jin's academic homepage.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="page-container">
+    <header class="site-header">
+      <div class="profile-row">
+        <div class="profile-card">
+          <img class="profile-photo" src="assets/avatar.jpg" alt="Portrait of Mingyu Jin">
+          <h3 class="profile-name">Mingyu Jin</h3>
+          <p class="profile-subtitle">Professor, Westriver University</p>
+          <p class="profile-meta">Phone: +86 571 8000 1234</p>
+          <p class="profile-meta">Email: <a href="mailto:mingyu.jin@westriver.edu.cn">mingyu.jin@westriver.edu.cn</a></p>
+        </div>
+      </div>
+
+      <nav aria-label="Primary navigation">
+        <ul class="site-nav">
+          <li><a href="index.html">Homepage</a></li>
+          <li><a href="publication.html" class="active">Publications</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="filter-section" aria-label="Filter publications by topic">
+        <h3 class="filter-heading">By topics:</h3>
+        <div class="topic-filters">
+          <button type="button" class="topic-btn active" data-topic="all" aria-pressed="true">Show All</button>
+          <button type="button" class="topic-btn" data-topic="t1" aria-pressed="false">Causal Reasoning</button>
+          <button type="button" class="topic-btn" data-topic="t2" aria-pressed="false">Foundation Models</button>
+          <button type="button" class="topic-btn" data-topic="t3" aria-pressed="false">Knowledge Graphs</button>
+          <button type="button" class="topic-btn" data-topic="t4" aria-pressed="false">Evaluation</button>
+          <button type="button" class="topic-btn" data-topic="t5" aria-pressed="false">AI for Science</button>
+          <button type="button" class="topic-btn" data-topic="t6" aria-pressed="false">Applications</button>
+        </div>
+        <p id="pub-count" class="pub-count"></p>
+      </section>
+
+      <p id="empty-notice" class="empty-notice is-hidden">No publications match the selected topic yet.</p>
+
+      <section class="pub-category">
+        <h3>Conference Proceedings</h3>
+
+        <div class="pub-year-group">
+          <h4>2026</h4>
+          <ul class="pub-list">
+            <li data-topics="t1 t2 t5">
+              Lin Chen, Hao Zhou, Yifan Xu, <strong>Mingyu Jin</strong>. 2026.
+              <em>Causal Verification Improves Multi-Step Scientific Reasoning in Foundation Models.</em>
+              In Proceedings of ICIS 2026.
+              <span class="pub-award">Best Paper Award</span>
+              <span class="pub-links">
+                <a href="pub/papers/jin2026_causal_reasoning.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
+                <a href="#">[Code]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-2026-1">[BIB]</button>
+              </span>
+              <div id="bib-2026-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{chen2026causal,
+  title     = {Causal Verification Improves Multi-Step Scientific Reasoning in Foundation Models},
+  author    = {Chen, Lin and Zhou, Hao and Xu, Yifan and Jin, Mingyu},
+  booktitle = {Proceedings of the International Conference on Intelligent Systems (ICIS)},
+  year      = {2026}
+}</code>
+              </div>
+            </li>
+            <li data-topics="t3 t5">
+              Siyuan Tang, Meiqi Sun, <strong>Mingyu Jin</strong>. 2026.
+              <em>Multi-Aspect Scientific Paper Retrieval via Dynamic Citation Graphs.</em>
+              In Proceedings of KDM 2026.
+              <span class="pub-links">
+                <a href="#">[PDF]</a>
+                <a href="#">[Code]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-2026-2">[BIB]</button>
+              </span>
+              <div id="bib-2026-2" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{tang2026retrieval,
+  title     = {Multi-Aspect Scientific Paper Retrieval via Dynamic Citation Graphs},
+  author    = {Tang, Siyuan and Sun, Meiqi and Jin, Mingyu},
+  booktitle = {Proceedings of KDM},
+  year      = {2026}
+}</code>
+              </div>
+            </li>
+            <li data-topics="t4 t6">
+              Jiawei Liu, Rui Zhang, <strong>Mingyu Jin</strong>. 2026.
+              <em>Measuring Distribution Robustness in Automated Tutoring Assistants.</em>
+              In Proceedings of EduAI 2026.
+              <span class="pub-links">
+                <a href="#">[PDF]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-2026-3">[BIB]</button>
+              </span>
+              <div id="bib-2026-3" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{liu2026tutoring,
+  title     = {Measuring Distribution Robustness in Automated Tutoring Assistants},
+  author    = {Liu, Jiawei and Zhang, Rui and Jin, Mingyu},
+  booktitle = {Proceedings of EduAI},
+  year      = {2026}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2025</h4>
+          <ul class="pub-list">
+            <li data-topics="t1 t4">
+              Yifan Xu, Bowen Ma, <strong>Mingyu Jin</strong>. 2025.
+              <em>Diagnosing Spurious Correlations in Counterfactual Question Answering.</em>
+              In Proceedings of MLF 2025.
+              <span class="pub-award">Oral</span>
+              <span class="pub-links">
+                <a href="#">[PDF]</a>
+                <a href="#">[Code]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-2025-1">[BIB]</button>
+              </span>
+              <div id="bib-2025-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{xu2025diagnosing,
+  title     = {Diagnosing Spurious Correlations in Counterfactual Question Answering},
+  author    = {Xu, Yifan and Ma, Bowen and Jin, Mingyu},
+  booktitle = {Proceedings of MLF},
+  year      = {2025}
+}</code>
+              </div>
+            </li>
+            <li data-topics="t2 t3">
+              Zhiqiang Wu, Lin Chen, <strong>Mingyu Jin</strong>. 2025.
+              <em>Structured Memory Augmentation for Long-Context Reasoning.</em>
+              In Proceedings of ICIS 2025.
+              <span class="pub-links">
+                <a href="#">[PDF]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-2025-2">[BIB]</button>
+              </span>
+              <div id="bib-2025-2" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{wu2025memory,
+  title     = {Structured Memory Augmentation for Long-Context Reasoning},
+  author    = {Wu, Zhiqiang and Chen, Lin and Jin, Mingyu},
+  booktitle = {Proceedings of ICIS},
+  year      = {2025}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2024</h4>
+          <ul class="pub-list">
+            <li data-topics="t4 t6">
+              Hao Zhou, Qianwen Li, <strong>Mingyu Jin</strong>. 2024.
+              <em>Calibrated Confidence Estimation for Clinical Decision Support.</em>
+              In Proceedings of DataSys 2024.
+              <span class="pub-award">Honorable Mention</span>
+              <span class="pub-links">
+                <a href="#">[PDF]</a>
+                <a href="#">[Code]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-2024-1">[BIB]</button>
+              </span>
+              <div id="bib-2024-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{zhou2024calibrated,
+  title     = {Calibrated Confidence Estimation for Clinical Decision Support},
+  author    = {Zhou, Hao and Li, Qianwen and Jin, Mingyu},
+  booktitle = {Proceedings of DataSys},
+  year      = {2024}
+}</code>
+              </div>
+            </li>
+            <li data-topics="t3 t6">
+              Meiqi Sun, Tao Wang, <strong>Mingyu Jin</strong>. 2024.
+              <em>Incremental Entity Linking Over Evolving Technical Documents.</em>
+              In Proceedings of MLF 2024.
+              <span class="pub-links">
+                <a href="#">[PDF]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-2024-2">[BIB]</button>
+              </span>
+              <div id="bib-2024-2" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{sun2024incremental,
+  title     = {Incremental Entity Linking Over Evolving Technical Documents},
+  author    = {Sun, Meiqi and Wang, Tao and Jin, Mingyu},
+  booktitle = {Proceedings of MLF},
+  year      = {2024}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="pub-category">
+        <h3>Journal Articles</h3>
+
+        <div class="pub-year-group">
+          <h4>2025</h4>
+          <ul class="pub-list">
+            <li data-topics="t1 t2 t4">
+              <strong>Mingyu Jin</strong>, Lin Chen, Hao Zhou. 2025.
+              <em>Toward Reliable Reasoning: A Unified Survey on Verification, Calibration, and Causal Alignment.</em>
+              In Journal of Intelligent Computing Research, Vol. 18, No. 3, pp. 412-458.
+              <span class="pub-links">
+                <a href="#">[PDF]</a>
+                <a href="#">[DOI]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2025-1">[BIB]</button>
+              </span>
+              <div id="bib-j2025-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{jin2025reliable,
+  title   = {Toward Reliable Reasoning: A Unified Survey on Verification, Calibration, and Causal Alignment},
+  author  = {Jin, Mingyu and Chen, Lin and Zhou, Hao},
+  journal = {Journal of Intelligent Computing Research},
+  volume  = {18},
+  number  = {3},
+  pages   = {412--458},
+  year    = {2025}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2023</h4>
+          <ul class="pub-list">
+            <li data-topics="t3 t4">
+              Tao Wang, <strong>Mingyu Jin</strong>. 2023.
+              <em>Graph-Constrained Decoding for Interpretable Information Extraction.</em>
+              In Transactions on Statistical Learning Systems, Vol. 11, No. 2, pp. 105-129.
+              <span class="pub-links">
+                <a href="#">[PDF]</a>
+                <a href="#">[DOI]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2023-1">[BIB]</button>
+              </span>
+              <div id="bib-j2023-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{wang2023graph,
+  title   = {Graph-Constrained Decoding for Interpretable Information Extraction},
+  author  = {Wang, Tao and Jin, Mingyu},
+  journal = {Transactions on Statistical Learning Systems},
+  volume  = {11},
+  number  = {2},
+  pages   = {105--129},
+  year    = {2023}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="pub-category">
+        <h3>Preprints</h3>
+
+        <div class="pub-year-group">
+          <h4>2026</h4>
+          <ul class="pub-list">
+            <li data-topics="t2 t5">
+              Hao Zhou, Lin Chen, Siyuan Tang, <strong>Mingyu Jin</strong>. 2026.
+              <em>Autonomous Hypothesis Testing With Tool-Augmented Scientific Agents.</em>
+              arXiv preprint arXiv:0000.12345.
+              <span class="pub-links">
+                <a href="#">[PDF]</a>
+                <a href="#">[Code]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-p2026-1">[BIB]</button>
+              </span>
+              <div id="bib-p2026-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{zhou2026autonomous,
+  title   = {Autonomous Hypothesis Testing With Tool-Augmented Scientific Agents},
+  author  = {Zhou, Hao and Chen, Lin and Tang, Siyuan and Jin, Mingyu},
+  journal = {arXiv preprint arXiv:0000.12345},
+  year    = {2026}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      &copy; 2026 Mingyu Jin &middot; Westriver University &middot; Complete list available on Google Scholar
+    </footer>
+  </div>
+
+  <script src="assets/publications.js"></script>
+</body>
+</html>
